@@ -1,0 +1,43 @@
+
+.navbar-brand, .nav-link { color: #fff !important; font-weight: 600; letter-spacing: 0.2px; }
+.navbar-brand { font-size: 1.1rem; }
+.nav-link { opacity: 0.95; }
+.nav-link:hover { opacity: 1; }
+/* Navbar background */
+.navbar-gradient { background: linear-gradient(135deg,#4158d0) !important; }
+/* Logo sizing */
+.navbar-brand img { height: 45px; width: auto; display: block; }
+
+/* CTA Đặt phòng */
+.btn-booking {
+  background: linear-gradient(135deg, #0ca107, #00ff1a);
+  color: #fff;
+  border: none;
+  font-weight: 700;
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  box-shadow: 0 6px 16px rgba(0, 102, 255, 0.25);
+  transition: transform 120ms ease, box-shadow 120ms ease, filter 120ms ease;
+}
+.btn-booking:hover { filter: brightness(0.98); transform: translateY(-1px); box-shadow: 0 8px 20px rgba(0, 102, 255, 0.3); }
+
+/* Avatar đơn giản với chữ cái */
+.avatar-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #28a745, #ffc107);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #111;
+  font-weight: 800;
+  font-size: 0.85rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+.avatar-circle:hover { filter: brightness(0.9); }
+/* Dropdown menu */
+.dropdown-menu { min-width: 8rem; border-radius: 0.75rem; overflow: hidden; }
+/* Navbar container spacing */
+.navbar .container { padding-left: 0; padding-right: 0; }
+/* Responsive */
